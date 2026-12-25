@@ -16,7 +16,7 @@ I spent five years designing graphics for Filipino esports before deciding to pu
 
 I still think like a designer when I write code. On a match poster, I wanted fans to see at a glance who was playing and when. Now, when I build a dashboard, I think about what someone needs to see first and what they’ll want to do next. My favorite part is getting to design that experience and then build it myself.
 
-I’m currently exploring where **software engineering** meets **data engineering**, with a growing interest in data analytics and data science.
+I’m learning **software engineering**, bringing my design principles into what I build, and exploring **data engineering**.
 
 ### Tech stack
 
