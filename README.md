@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2563eb/carylatienza" alt="Caryl’s GitHub contributions over the past year. Darker blue indicates more activity." />
+  <img src="./reef.svg" width="100%" alt="A pixel shark swims over Caryl’s GitHub contributions for the past year. Taller, brighter columns mark more active days." />
 </p>
 
 I spent five years designing graphics for Filipino esports before deciding to pursue a career in tech. I’m now studying IT at the Polytechnic University of the Philippines.
