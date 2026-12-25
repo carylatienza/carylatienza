@@ -36,7 +36,7 @@ I’m currently exploring where **software engineering** meets **data engineerin
 | --- | --- |
 | **Esports design** | I designed tournament graphics, team branding, and social content for Tencent Games, ONIC Philippines, and TNC Pro Team. |
 | **Seekers Guild** | I lead our volunteer team. We’ve organized two Founders Live Manila events so far. |
-| **GDG on Campus Quezon City** | I served as Chief Creative Officer. |
-| **Event volunteering** | I volunteer at tech events, including OpenAI events, App Builders, the PHP Hackathon, and Grok Bot events. |
+| **GDG on Campus PUP** | I served as Chief Creative Officer. |
+| **Event volunteering** | I volunteer at OpenAI Events, App Builders PH Hackathon, and Grok Bot Events. |
 | **DiaBeatThis** | I designed the interface for our diabetes companion app. We placed first runner-up at the 2025 GenAI Philippines Agentic AI Hackathon. |
 | **Invention awards** | DOST-SEI imake.wemake winner (2024), two-time IPOPHL national champion (2022, 2023), and Indonesia Inventors Day gold awardee (2022). |
