@@ -20,14 +20,14 @@ I’m currently exploring where **software engineering** meets **data engineerin
 
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,py,java,postgres,mysql,git,figma" width="460" alt="TypeScript, React, Next.js, Node.js, Python, Java, PostgreSQL, MySQL, Git and Figma" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,html,tailwind,py,java,php,postgres,mysql,git,figma" width="598" alt="TypeScript, React, Next.js, Node.js, HTML, Tailwind CSS, Python, Java, PHP, PostgreSQL, MySQL, Git and Figma" />
 
 ### Selected projects
 
 | Project | What it does |
 | --- | --- |
 | [**Student Activity Monitor**](https://sam.carylatienza.com/) | Gives teachers a live attendance roster for Google Meet and a PDF report after class. |
-| [**ReadiLY**](https://github.com/carylatienza/readiLY) | Helps Grade 1–3 teachers assess oral reading offline and fills out the required DepEd form. |
+| **ReadiLY** | Helps Grade 1–3 teachers assess oral reading offline and fills out the required DepEd form. |
 | [**Hotel Reservation System**](https://github.com/carylatienza/OOP_HotelReservationSystem) | I led a team building a Java desktop app that prevents double bookings and calculates bills for a 30-room hotel. |
 
 ### Design, community & awards
