@@ -2,7 +2,7 @@
 
 <p align="center">
   Manila, Philippines &nbsp;·&nbsp;
-  <a href="https://oope-portfolio-carylatienzas-projects.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.carylatienza.com/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/carylatienzaa/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://www.behance.net/carylatienzaa">Behance</a> &nbsp;·&nbsp;
   <a href="mailto:carylatienzaa@gmail.com">Email</a>
