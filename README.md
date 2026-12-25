@@ -12,13 +12,11 @@
   <img src="https://ghchart.rshah.org/2563eb/carylatienza" alt="Caryl’s GitHub contributions over the past year. Darker blue indicates more activity." />
 </p>
 
-I spent five years designing graphics for Philippine esports before I wrote my first line of code. Now I study IT at the Polytechnic University of the Philippines and build web apps.
+I spent five years designing graphics for Filipino esports before deciding to pursue a career in tech. I’m now studying IT at the Polytechnic University of the Philippines.
 
-I built a full-stack app with Next.js and PostgreSQL during my internship at **ED3N Ventures**. These days, I work on the front end of the **AWS Student Builder Group PUP** website.
+I still think like a designer when I write code. On a match poster, I wanted fans to see at a glance who was playing and when. Now, when I build a dashboard, I think about what someone needs to see first and what they’ll want to do next. My favorite part is getting to design that experience and then build it myself.
 
-### What I’m exploring
-
-I’m exploring where **software engineering** meets **data engineering**, with a growing interest in data analytics and data science.
+I’m currently exploring where **software engineering** meets **data engineering**, with a growing interest in data analytics and data science.
 
 ### Tech stack
 
@@ -32,12 +30,13 @@ I’m exploring where **software engineering** meets **data engineering**, with 
 | [**ReadiLY**](https://github.com/carylatienza/readiLY) | Helps Grade 1–3 teachers assess oral reading offline and fills out the required DepEd form. |
 | [**Hotel Reservation System**](https://github.com/carylatienza/OOP_HotelReservationSystem) | I led a team building a Java desktop app that prevents double bookings and calculates bills for a 30-room hotel. |
 
-<details>
-<summary><strong>Design, community & awards</strong></summary>
+### Design, community & awards
 
-- **Esports** — I designed tournament graphics, team branding, and social content for organizations including Tencent Games, ONIC Philippines, and TNC Pro Team.
-- **DiaBeatThis** — I designed the interface for a diabetes companion app. Our team placed first runner-up at the 2025 GenAI Philippines Agentic AI Hackathon.
-- **Community** — I’ve led volunteers at Seekers Guild and worked on design and partnerships at GDG on Campus PUP.
-- **Invention** — DOST-SEI imake.wemake winner (2024), two-time IPOPHL national champion (2022, 2023), and Indonesia Inventors Day gold awardee (2022).
-
-</details>
+| Name | Description |
+| --- | --- |
+| **Esports design** | I designed tournament graphics, team branding, and social content for Tencent Games, ONIC Philippines, and TNC Pro Team. |
+| **Seekers Guild** | I lead our volunteer team. We’ve organized two Founders Live Manila events so far. |
+| **GDG on Campus Quezon City** | I served as Chief Creative Officer. |
+| **Event volunteering** | I volunteer at tech events, including OpenAI events, App Builders, the PHP Hackathon, and Grok Bot events. |
+| **DiaBeatThis** | I designed the interface for our diabetes companion app. We placed first runner-up at the 2025 GenAI Philippines Agentic AI Hackathon. |
+| **Invention awards** | DOST-SEI imake.wemake winner (2024), two-time IPOPHL national champion (2022, 2023), and Indonesia Inventors Day gold awardee (2022). |
